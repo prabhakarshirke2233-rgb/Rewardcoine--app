@@ -1,0 +1,45 @@
+import 'package:flutter/material.dart';
+
+class MissionScreen extends StatelessWidget {
+  const MissionScreen({Key? key}) : super(key: key);
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text('Mission'),
+      ),
+      body: ListView(
+        padding: const EdgeInsets.all(16.0),
+        children: const [
+          Card(
+            child: ListTile(
+              leading: Icon(Icons.flag),
+              title: Text('Daily Check-in'),
+              subtitle: Text('Claim your daily reward coins'),
+              trailing: Icon(Icons.arrow_forward_ios),
+            ),
+          ),
+          SizedBox(height: 12),
+          Card(
+            child: ListTile(
+              leading: Icon(Icons.task_alt),
+              title: Text('Complete a Survey'),
+              subtitle: Text('Earn 50 coins'),
+              trailing: Icon(Icons.arrow_forward_ios),
+            ),
+          ),
+          SizedBox(height: 12),
+          Card(
+            child: ListTile(
+              leading: Icon(Icons.share),
+              title: Text('Invite Friends'),
+              subtitle: Text('Earn 100 coins per referral'),
+              trailing: Icon(Icons.arrow_forward_ios),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}();
