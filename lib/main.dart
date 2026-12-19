@@ -4,6 +4,20 @@ import 'package:provider/provider.dart';
 import 'services/reward_operations_service.dart';
 import 'screens/auth_screen.dart';
 import 'screens/main_navigation_shell.dart';
+MaterialApp(
+  title: 'RewardCoin App',
+  theme: ThemeData(
+    primarySwatch: Colors.blue,
+  ),
+  initialRoute: '/',
+  routes: {
+    '/': (context) =&gt; const AuthScreen(),
+    '/reward': (context) =&gt; const RewardScreen(),
+    '/mission': (context) =&gt; const MissionScreen(),
+    '/leaderboard': (context) =&gt; const LeaderboardScreen(),
+  },
+)
+  
 void main() async {
 WidgetsFlutterBinding.ensureInitialized();
 await Firebase.initializeApp();
