@@ -1,22 +1,20 @@
 workflows:
-  rewardcoine-workflow:
-    name: Rewardcoine App CI/CD
-    instance_type: mac_mini_m1
-    environment:
-      flutter: stable
-      xcode: latest
-      cocoapods: default
-    scripts:
-      - name: Install dependencies
-        script: |
-          flutter pub get
-      - name: Build Android APK
-        script: |
-          flutter build apk --release
-      - name: Build iOS App
-        script: |
-          flutter build ios --release --no-codesign
-    artifacts:
-      - build/app/outputs/flutter-apk/app-release.apk
-      - build/ios/iphoneos/Runner.app
+rewardcoine-workflow:
+name:Rewardcione AppCI/CD
+max_build_duration:60
+instance_type:mac_mini_m1
+environment:
+flutter:stable
+xcode:latest
+cocoapods:defult
+scripts:
+— name: set up flutter package get
+scripts:|
+flutter pub get
+— name: build flutter App (APK)
+scripts:|
+flutter build apk--release
+artifacts
+— build//outputs//*.apk</pte>
+
 
