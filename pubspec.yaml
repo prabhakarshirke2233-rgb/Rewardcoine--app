@@ -1,7 +1,6 @@
 environment:
-  sdk: '&gt;=3.0.0 &lt;4.0.0'
-
-dependencies:
-  flutter:
+  sdk: '>=3.0.0 <4.0.0'
+  dependences:
+    flutter:
     sdk: flutter
-    
+  
