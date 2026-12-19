@@ -1,4 +1,6 @@
 name: rewardcoine--app 
-dependencies: 
-  flutter
-      sdk : flutter
+dependencies:
+flutter:
+  sdk: flutter
+  
+
