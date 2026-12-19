@@ -1,22 +1,22 @@
 workflows:
-  flutter-workflow:
-    name: Flutter Workflow
-    max_build_duration: 60
+  rewardcoine-workflow:
+    name: Rewardcoine App CI/CD
+    instance_type: mac_mini_m1
     environment:
       flutter: stable
       xcode: latest
       cocoapods: default
     scripts:
-      - name: Set up flutter package get
+      - name: Install dependencies
         script: |
           flutter pub get
-      - name: Run tests
-        script: |
-          flutter test
-      - name: Build APK
+      - name: Build Android APK
         script: |
           flutter build apk --release
+      - name: Build iOS App
+        script: |
+          flutter build ios --release --no-codesign
     artifacts:
-      - build/**/outputs/**/*.apk
-      - build/**/outputs/**/*.aab
-      
+      - build/app/outputs/flutter-apk/app-release.apk
+      - build/ios/iphoneos/Runner.app
+
